@@ -17,6 +17,9 @@ Key focus areas:
 - Units sold by fragrance family
 - Inventory value across warehouses
 
+📊 Dashboard Preview
+<img width="1148" height="728" alt="Isak perfume snapshot" src="https://github.com/user-attachments/assets/8b468321-176e-47dd-8351-c14e5a6ef228" />
+
 ---
 
 📊 Key Dashboard Features
