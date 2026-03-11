@@ -1,11 +1,11 @@
-🌟 ISAK Perfume Sales & Inventory Dashboard
+ ISAK Perfume Sales & Inventory Dashboard
 
 This project showcases an interactive Power BI dashboard analyzing the sales performance, profitability, and inventory distribution of ISAK Perfumes.
 The dashboard provides insights into top-performing fragrances, revenue trends, and warehouse inventory to support better business decisions.
 
 ---
 
-🎯 Project Objective
+ Project Objective
 
 The objective of this project is to monitor perfume sales performance and identify patterns in product demand, profitability, and inventory across warehouses.
 
@@ -17,12 +17,12 @@ Key focus areas:
 - Units sold by fragrance family
 - Inventory value across warehouses
 
-📊 Dashboard Preview
+ Dashboard Preview
 <img width="1148" height="728" alt="Isak perfume snapshot" src="https://github.com/user-attachments/assets/8b468321-176e-47dd-8351-c14e5a6ef228" />
 
 ---
 
-📊 Key Dashboard Features
+ Key Dashboard Features
 
 Business KPIs
 
@@ -48,7 +48,7 @@ Warehouse Analysis
 
 ---
 
-🛠 Tools Used
+ Tools Used
 
 - Power BI
 - Data Analysis
@@ -56,7 +56,7 @@ Warehouse Analysis
 
 ---
 
-💡 Insights
+ Insights
 
 - A few perfume variants generate the majority of profit
 - Citrus and woody fragrances show strong demand
